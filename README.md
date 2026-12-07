@@ -1,4 +1,4 @@
-# DINO-Fusion: physically constrained diffusion sampling of ocean states (JAMES 2026)
+# DINO-Fusion: physically constrained diffusion sampling of ocean states
 
 Code to reproduce the figures and tables of the paper.
 
