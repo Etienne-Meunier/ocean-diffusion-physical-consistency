@@ -1,0 +1,40 @@
+# Environment of training, sampling, a posteriori steps 0, 1, 3, 4 and figures. Versions are those of the environment
+# the package was last run with (December 2026); torch/torchvision can follow the CUDA version of the machine.
+name: diffusion
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pytorch=2.7
+  - torchvision
+  - numpy
+  - scipy
+  - pandas
+  - jinja2
+  - matplotlib
+  - seaborn
+  - xarray
+  - dask
+  - netcdf4
+  - cftime
+  - f90nml
+  - gsw=3.6
+  - xgcm=0.8.1
+  - xnemogcm=0.4
+  - xrft
+  - gcm_filters
+  - cartopy
+  - cmocean
+  - scikit-learn
+  - einops
+  - tqdm
+  - ipdb
+  - jupyter_client
+  - ipykernel
+  - pip
+  - pip:
+      - diffusers==0.27.2
+      - accelerate==0.29.2
+      - webdataset==0.2.86
+      - tensordict==0.1.2
+      - wandb

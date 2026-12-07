@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.DS_Store
+._*
+.ipynb_checkpoints/
+
+# figure outputs (Results/figures/output or $PAPER_FIGURES)
+Results/figures/output/
+
+# training outputs of Diffusion_Model/train/train.py
+diffModel_experiences/
+wandb/
+
+# data: lives under $OCEANDATA, never in the repository
+oceandata/
+*.zip
+*.tar
+*.nc
+!Results/analysis_scripts/data/DINO_1deg_mesh_mask_david_renamed.nc
